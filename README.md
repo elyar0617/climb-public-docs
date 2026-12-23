@@ -1,6 +1,6 @@
-# Climb Public Docs
+# NAGIYO Public Docs
 
-Public documentation pages for the Climb Android app.
+Public documentation pages for the NAGIYO Android app, previously named Climb. The repository keeps its original name so the published addresses do not change.
 
 This repository is intended for GitHub Pages hosting and should contain documentation pages only. It should not include Android source code, build files, signing files, or private project assets.
 
@@ -24,7 +24,6 @@ https://<github-username>.github.io/climb-public-docs/privacy-policy
 
 ## Before Publishing
 
-- Replace `support@yourdomain.com` with the real support email when available.
 - Confirm the effective date is correct.
-- Re-review the policy whenever Climb adds login, cloud sync, analytics, ads, payments, bank connections, AI services, or third-party SDKs.
+- Re-review the policy whenever NAGIYO adds login, cloud sync, analytics, ads, payments, bank connections, AI services, or third-party SDKs.
 

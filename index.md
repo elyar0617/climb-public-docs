@@ -1,9 +1,8 @@
-# Climb
+# NAGIYO
 
-Climb is a debt payoff planning app that helps users decide what to pay next, understand why it matters, and track progress over time.
+NAGIYO is a debt payoff planner that helps you know what to pay next and why. It was previously named Climb.
 
 ## Public Pages
 
 - [Privacy Policy](privacy-policy.md)
 - [Support](support.md)
-
